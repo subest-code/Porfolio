@@ -1,0 +1,47 @@
+body{
+    background-color: #232323;
+    color: #ffffff;
+    width: 80%;
+    margin: auto;
+    justify-content: center;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: rgb(130, 42, 231);
+    padding: 2px;
+}
+
+p{
+    color: #dddddd;
+}
+div.header{
+    text-align: left;
+}
+section.selected-projects{
+    padding: 5px;
+}
+.projects {
+    display: flex;
+}
+div.right{
+    justify-content: right;
+    padding: 7px;
+    border: 1px solid black;
+    margin: 5px;
+    border-radius: 5%;
+}
+div.left{
+    justify-content: left;
+    padding: 7px;
+    border: 1px solid black;
+    margin: 5px;
+    border-radius: 5%;
+}
+.footer-wrapper{
+    text-align: center;
+    margin-top: 9px;
+}
+section.contact{
+    text-align: left;
+}
